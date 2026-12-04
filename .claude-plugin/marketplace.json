@@ -1,0 +1,12 @@
+{
+  "name": "claude-master-bar",
+  "owner": { "name": "GuramiGorgadze" },
+  "description": "master-bar: usage rings, prompt-cache warmth and a Master prompt button above the Claude Code prompt.",
+  "plugins": [
+    {
+      "name": "master-bar",
+      "source": "./",
+      "description": "A bar above the prompt: rings for context and 5-hour/7-day usage, prompt-cache warmth, and a Master prompt button that rewrites your draft."
+    }
+  ]
+}
